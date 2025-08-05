@@ -1,0 +1,106 @@
+/* style.css for registration & login */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('../images/background.png') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.auth-container {
+  background: rgba(255, 255, 255, 0.95); /* slightly transparent for readability */
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+.auth-container h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-container input,
+.auth-container select {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.auth-container button {
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.auth-container button:hover {
+  background-color: #1e3a8a;
+}
+
+.auth-container p {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.auth-container a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.auth-container a:hover {
+  text-decoration: underline;
+}
+
+/* 🔍 Responsive Design */
+@media (max-width: 480px) {
+  .auth-container {
+    padding: 20px;
+    margin: 0 10px;
+  }
+
+  .auth-container h2 {
+    font-size: 20px;
+  }
+
+  .auth-container input,
+  .auth-container select {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .auth-container button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .auth-container p {
+    font-size: 13px;
+  }
+
+  .auth-container form,
+  .auth-container p,
+  .auth-container h2 {
+    text-align: center;
+  }
+}
